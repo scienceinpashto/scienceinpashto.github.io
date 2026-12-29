@@ -1,0 +1,24 @@
+﻿term_ps,term_en,definition_ps,url,taught_in
+وکټور,vector,یو هندسي شی چې اوږدوالی او لوری لري، او له مختصاتو خپلواک دی.,https://scienceinpashto.org/glossary/#vector,https://scienceinpashto.org/gr/1/
+قاعده,basis,د ټاکلو وکټورونو یوه ډله چې نور ټول وکټورونه پرې لیکل کېږي.,https://scienceinpashto.org/glossary/#basis,https://scienceinpashto.org/gr/1/
+مرکبې,components,هغه عددونه چې یو وکټور په یوه ټاکلې قاعده کې ښيي.,https://scienceinpashto.org/glossary/#components,https://scienceinpashto.org/gr/1/
+شاخص,index,هغه کوچنی عدد یا توری چې د یوه شي د مرکبې نوم دی؛ توان نه دی.,https://scienceinpashto.org/glossary/#index,https://scienceinpashto.org/gr/1/
+نقطوي ضرب,dot product,د دوو وکټورونو هغه ضرب چې یو عدد ورکوي او اوږدوالی او زاویه پرې اندازه کېږي.,https://scienceinpashto.org/glossary/#dot-product,https://scienceinpashto.org/gr/1/
+اورتونورمال قاعده,orthonormal basis,هغه قاعده چې وکټورونه یې یو پر بل عمود دي او د هر یوه اوږدوالی 1 دی.,https://scienceinpashto.org/glossary/#orthonormal-basis,https://scienceinpashto.org/gr/1/
+د کرونکر ډلټا,Kronecker delta,هغه نښه چې که دواړه شاخصونه یو شان وي 1 ده، او که نه 0.,https://scienceinpashto.org/glossary/#kronecker-delta,https://scienceinpashto.org/gr/1/
+ثابت,invariant,هغه مقدار چې د مختصاتو یا قاعدې په بدلولو نه بدلېږي.,https://scienceinpashto.org/glossary/#invariant,https://scienceinpashto.org/gr/1/
+مختصاتي قاعده,coordinate basis,هغه قاعده چې وکټورونه یې د ځای د وکټور له جزئي مشتقونو جوړېږي.,https://scienceinpashto.org/glossary/#coordinate-basis,https://scienceinpashto.org/gr/1/
+قطبي مختصات,polar coordinates,هغه مختصات چې یو ټکی له مرکز څخه په واټن او په یوه زاویه ښيي.,https://scienceinpashto.org/glossary/#polar-coordinates,https://scienceinpashto.org/gr/1/
+جزئي مشتق,partial derivative,د یوه تابع مشتق د یوه متحول په نسبت، چې نور متحولونه ثابت ساتل کېږي.,https://scienceinpashto.org/glossary/#partial-derivative,https://scienceinpashto.org/gr/2/
+ځنځیري قاعده,chain rule,هغه قاعده چې د یوه تابع مشتق د منځنیو متحولونو له لارې ورکوي.,https://scienceinpashto.org/glossary/#chain-rule,https://scienceinpashto.org/gr/2/
+د جاکوبین ماتریکس,Jacobian matrix,د هغو جزئي مشتقونو ماتریکس چې له یوو مختصاتو بلو ته بدلون ښيي.,https://scienceinpashto.org/glossary/#jacobian-matrix,https://scienceinpashto.org/gr/2/
+د کرښې عنصر,line element,د دوو ډېرو نږدې ټکو تر منځ د واټن مربع، چې په مختصاتو لیکل شوې وي.,https://scienceinpashto.org/glossary/#line-element,https://scienceinpashto.org/gr/2/
+متریک,metric,هغه مقدارونه چې د مختصاتو بدلون په رښتیني واټن بدلوي.,https://scienceinpashto.org/glossary/#metric,https://scienceinpashto.org/gr/2/
+کووکټور,covector,هغه شی چې مرکبې یې لکه جزئي مشتقونه بدلېږي، او ښکتنی شاخص لري.,https://scienceinpashto.org/glossary/#covector,https://scienceinpashto.org/gr/2/
+د اینشټاین د جمع قرارداد,Einstein summation convention,که یو شاخص په یوه جمله کې دوه ځله راشي، پر هغه جمع نیول کېږي.,https://scienceinpashto.org/glossary/#einstein-summation-convention,https://scienceinpashto.org/gr/3/
+تکراري شاخص,dummy index,هغه شاخص چې دوه ځله راځي او جمع پرې نیول کېږي.,https://scienceinpashto.org/glossary/#dummy-index,https://scienceinpashto.org/gr/3/
+ازاد شاخص,free index,هغه شاخص چې په یوه جمله کې یوازې یو ځل راځي.,https://scienceinpashto.org/glossary/#free-index,https://scienceinpashto.org/gr/3/
+د ماتریکس اثر,trace,د یوه ماتریکس د قطر د عنصرونو جمع.,https://scienceinpashto.org/glossary/#trace,https://scienceinpashto.org/gr/3/
+د لېوي چیویتا نښه,Levi-Civita symbol,هغه نښه چې د شاخصونو د ترتیب له مخې 1، منفي 1 یا 0 ده.,https://scienceinpashto.org/glossary/#levi-civita-symbol,https://scienceinpashto.org/gr/3/
+د کریسټوفل نښې,Christoffel symbols,هغه مقدارونه چې ښيي قاعدوي وکټورونه له یوه ټکي تر بل ټکي څنګه بدلېږي.,https://scienceinpashto.org/glossary/#christoffel-symbols,https://scienceinpashto.org/gr/1/
+تور تشیال,black hole,د فضا-وخت هغه سیمه چې جاذبه یې دومره قوي ده چې رڼا هم ترې نه شي وتلی.,https://scienceinpashto.org/glossary/#black-hole,https://scienceinpashto.org/gr/

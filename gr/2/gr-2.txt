@@ -1,0 +1,122 @@
+عمومي نسبیت
+لوست 2: د څو متحولونو حساب
+General Relativity 2: Calculus of several variables
+
+ډاکټر وکیل سرفراز
+ساینس او مصنوعي ځیرکتیا په پښتو
+https://scienceinpashto.org/gr/2/
+CC BY 4.0: https://creativecommons.org/licenses/by/4.0/
+ریاضي د LaTeX په بڼه د $ نښو تر منځ لیکل شوې ده.
+
+------------------------------------------------------------------------
+
+په دې لوست کې
+د عمومي نسبیت هره معادله له جزئي مشتقونو جوړه ده. په دې لوست کې هغه وسایل تیاروو چې ټول کورس پرې ولاړ دی:
+
+- جزئي مشتق او ځنځیري قاعده (chain rule).
+- د جاکوبین ماتریکس (Jacobian) چې له یوو مختصاتو بلو ته مو وړي.
+- د کرښې عنصر (line element) $ds^2$. دا به زموږ لومړی متریک وي.
+
+## جزئي مشتق
+
+که $f$ په دوو متحولونو $x$ او $y$ پورې تړلی وي، د $x$ په نسبت جزئي مشتق دا دی چې $y$ ثابت ونیسو او یوازې $x$ بدل کړو:
+
+$$ \frac{\partial f}{\partial x} = \lim_{h\to 0}\frac{f(x+h,\,y) - f(x,\,y)}{h} . $$
+
+د بېلګې په توګه، که $f = x^2 y$ وي، نو $\dfrac{\partial f}{\partial x} = 2xy$ او $\dfrac{\partial f}{\partial y} = x^2$.
+
+که دواړه متحولونه په یوه وخت کې لږ بدل شي، د $f$ ټول بدلون دا دی:
+
+$$ df = \frac{\partial f}{\partial x}\,dx + \frac{\partial f}{\partial y}\,dy . $$
+
+دا کرښه په یاد وساتئ. په راتلونکي لوست کې به یې په یوه ډېره لنډه بڼه ولیکو.
+
+## ځنځیري قاعده
+
+اوس فرض کړئ چې $x$ او $y$ په خپله په نویو متحولونو $r$ او $\theta$ پورې تړلي دي. نو $f$ هم په $r$ او $\theta$ پورې تړلی دی، او
+
+$$ \frac{\partial f}{\partial r} = \frac{\partial f}{\partial x}\frac{\partial x}{\partial r} + \frac{\partial f}{\partial y}\frac{\partial y}{\partial r}, \qquad \frac{\partial f}{\partial \theta} = \frac{\partial f}{\partial x}\frac{\partial x}{\partial \theta} + \frac{\partial f}{\partial y}\frac{\partial y}{\partial \theta} . $$
+
+قاعده ساده ده: له $f$ څخه تر $r$ پورې هره لاره ووهئ، په هره لاره کې مشتقونه سره ضرب کړئ، او لارې سره جمع کړئ.
+
+## د جاکوبین ماتریکس
+
+د قطبي مختصاتو لپاره $x = r\cos\theta$ او $y = r\sin\theta$. څلور جزئي مشتقونه په یوه ماتریکس کې ږدو:
+
+تعریف: د جاکوبین ماتریکس
+$$ J = \begin{pmatrix} \dfrac{\partial x}{\partial r} & \dfrac{\partial x}{\partial \theta} \\[2ex] \dfrac{\partial y}{\partial r} & \dfrac{\partial y}{\partial \theta} \end{pmatrix} = \begin{pmatrix} \cos\theta & -r\sin\theta \\ \sin\theta & r\cos\theta \end{pmatrix}, \qquad \det J = r . $$
+
+پام وکړئ چې د دې ماتریکس ستنې هماغه $\mathbf{e}_r$ او $\mathbf{e}_\theta$ دي چې په تېر لوست کې مو وموندل. دا تصادف نه دی: جاکوبین هماغه شی دی چې قاعده بدلوي.
+
+د کوچنیو بدلونونو لپاره:
+
+$$ dx = \cos\theta\,dr - r\sin\theta\,d\theta, \qquad dy = \sin\theta\,dr + r\cos\theta\,d\theta . $$
+
+سرچپه لوری هم پکار دی. له $r^2 = x^2 + y^2$ او $\tan\theta = y/x$ څخه:
+
+$$ \frac{\partial r}{\partial x} = \cos\theta, \quad \frac{\partial r}{\partial y} = \sin\theta, \quad \frac{\partial \theta}{\partial x} = -\frac{\sin\theta}{r}, \quad \frac{\partial \theta}{\partial y} = \frac{\cos\theta}{r} . $$
+
+دا څلور عددونه د $J$ سرچپه ماتریکس $J^{-1}$ جوړوي. تاسو کولی شئ دا وازمویئ: $J\,J^{-1}$ باید د واحد ماتریکس شي.
+
+## د کرښې عنصر: لومړی متریک
+
+دوه ټکي واخلئ چې یو بل ته ډېر نږدې دي. په کارتیزي مختصاتو کې د دوی تر منځ واټن د فیثاغورث قضیه ده:
+
+$$ ds^2 = dx^2 + dy^2 . $$
+
+همدا واټن په قطبي مختصاتو کې څه ډول ښکاري؟ د $dx$ او $dy$ پورتني فورمولونه پکې ږدو:
+
+$$ \begin{aligned} ds^2 &= (\cos\theta\,dr - r\sin\theta\,d\theta)^2 + (\sin\theta\,dr + r\cos\theta\,d\theta)^2 \\ &= (\cos^2\theta + \sin^2\theta)\,dr^2 + r^2(\sin^2\theta + \cos^2\theta)\,d\theta^2 \\ &\quad + (-2r\sin\theta\cos\theta + 2r\sin\theta\cos\theta)\,dr\,d\theta \\ &= dr^2 + r^2\,d\theta^2 . \end{aligned} $$
+
+قضیه: د هوارې مستوي د کرښې عنصر په قطبي مختصاتو کې
+$$ ds^2 = dr^2 + r^2\,d\theta^2 $$
+
+دا فورمول ښه وګورئ، ځکه د ټول کورس ټول فکر پکې پروت دی.
+
+- واټن $ds$ بدل نه شو. موږ یوازې مختصات بدل کړل.
+- خو د فورمول بڼه بدله شوه: اوس د $d\theta^2$ مخې ته $r^2$ ولاړ دی.
+- دا $r^2$ هماغه $\mathbf{e}_\theta\cdot\mathbf{e}_\theta$ دی چې په تېر لوست کې مو وموند.
+
+هغه عددونه چې د $dr^2$ او $d\theta^2$ مخې ته ولاړ دي، دلته 1 او $r^2$، متریک نومېږي. متریک موږ ته وايي چې د مختصاتو بدلون څنګه په رښتیني واټن بدلوو. په عمومي نسبیت کې **متریک په خپله جاذبه ده.**
+
+حل شوې بېلګه: د یوې منحني اوږدوالی
+**(الف)** د $R$ شعاع د دایرې محیط پیدا کړئ.
+
+پر دایره $r = R$ ثابت دی، نو $dr = 0$، او $ds = R\,d\theta$. له دې امله
+
+$$ s = \int_0^{2\pi} R\,d\theta = 2\pi R . $$
+
+**(ب)** د مارپېچ $r = \theta$ اوږدوالی له $\theta = 0$ څخه تر $\theta = 2\pi$ پورې پیدا کړئ.
+
+دلته $dr = d\theta$، نو $ds^2 = d\theta^2 + \theta^2\,d\theta^2 = (1 + \theta^2)\,d\theta^2$، او
+
+$$ s = \int_0^{2\pi}\sqrt{1 + \theta^2}\;d\theta = \frac{1}{2}\left[\theta\sqrt{1+\theta^2} + \sinh^{-1}\theta\right]_0^{2\pi} . $$
+
+د $\theta = 2\pi$ لپاره $\theta\sqrt{1+\theta^2} = 39.975$ او $\sinh^{-1}\theta = 2.537$، او د $\theta = 0$ لپاره دواړه صفر دي. نو
+
+$$ s = \frac{1}{2}\,(39.975 + 2.537) = 21.26 . $$
+
+په دواړو حالتونو کې طریقه یوه ده: متریک واخلئ، منحني پکې کېږدئ، او انتیګرال ونیسئ. په اتمه برخه کې به په همدې طریقه د تور تشیال شاوخوا واټنونه او وختونه حساب کړو.
+
+## مشتقونه په بل ډول بدلېږي
+
+اوس د ځنځیري قاعدې په مرسته $\partial f/\partial x$ په قطبي مختصاتو لیکو:
+
+$$ \frac{\partial f}{\partial x} = \frac{\partial f}{\partial r}\frac{\partial r}{\partial x} + \frac{\partial f}{\partial \theta}\frac{\partial \theta}{\partial x} = \cos\theta\,\frac{\partial f}{\partial r} - \frac{\sin\theta}{r}\,\frac{\partial f}{\partial \theta} . $$
+
+دا د $dx$ او $dy$ له فورمولونو سره پرتله کړئ. کوچني بدلونونه $dx, dy$ د ماتریکس $J$ په مرسته بدلېږي. خو مشتقونه $\partial f/\partial x, \partial f/\partial y$ د سرچپه ماتریکس $J^{-1}$ په مرسته بدلېږي.
+
+یادونه
+دلته دوه ډوله شیان راڅرګند شول چې یو د بل سرچپه بدلېږي:
+
+- هغه چې لکه $dx$ بدلېږي: دا به وکټورونه شي، له پورتني شاخص سره.
+- هغه چې لکه $\partial f/\partial x$ بدلېږي: دا به کووکټورونه (covectors) شي، له ښکتني شاخص سره.
+
+دا توپیر په کارتیزي مختصاتو کې نه لیدل کېږي، ځکه هلته $J$ یو څرخول دی او سرچپه یې له ځان سره نږدې یو شان دی. خو په کږو مختصاتو او کږه فضا کې دا توپیر هر څه دی.
+
+## لنډیز
+
+- ټول بدلون: $df = \dfrac{\partial f}{\partial x}dx + \dfrac{\partial f}{\partial y}dy$.
+- جاکوبین $J$ کوچني بدلونونه له یوو مختصاتو بلو ته وړي؛ مشتقونه د $J^{-1}$ په مرسته ځي.
+- د هوارې مستوي متریک په قطبي مختصاتو کې: $ds^2 = dr^2 + r^2 d\theta^2$.
+- د هرې منحني اوږدوالی د $ds$ انتیګرال دی.

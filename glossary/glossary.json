@@ -9,138 +9,161 @@
    "ps": "وکټور",
    "en": "vector",
    "definition_ps": "یو هندسي شی چې اوږدوالی او لوری لري، او له مختصاتو خپلواک دی.",
-   "taught_in": "https://scienceinpashto.org/gr/0-1/"
+   "url": "https://scienceinpashto.org/glossary/#vector",
+   "taught_in": "https://scienceinpashto.org/gr/1/"
   },
   {
    "ps": "قاعده",
    "en": "basis",
    "definition_ps": "د ټاکلو وکټورونو یوه ډله چې نور ټول وکټورونه پرې لیکل کېږي.",
-   "taught_in": "https://scienceinpashto.org/gr/0-1/"
+   "url": "https://scienceinpashto.org/glossary/#basis",
+   "taught_in": "https://scienceinpashto.org/gr/1/"
   },
   {
    "ps": "مرکبې",
    "en": "components",
    "definition_ps": "هغه عددونه چې یو وکټور په یوه ټاکلې قاعده کې ښيي.",
-   "taught_in": "https://scienceinpashto.org/gr/0-1/"
+   "url": "https://scienceinpashto.org/glossary/#components",
+   "taught_in": "https://scienceinpashto.org/gr/1/"
   },
   {
    "ps": "شاخص",
    "en": "index",
    "definition_ps": "هغه کوچنی عدد یا توری چې د یوه شي د مرکبې نوم دی؛ توان نه دی.",
-   "taught_in": "https://scienceinpashto.org/gr/0-1/"
+   "url": "https://scienceinpashto.org/glossary/#index",
+   "taught_in": "https://scienceinpashto.org/gr/1/"
   },
   {
    "ps": "نقطوي ضرب",
    "en": "dot product",
    "definition_ps": "د دوو وکټورونو هغه ضرب چې یو عدد ورکوي او اوږدوالی او زاویه پرې اندازه کېږي.",
-   "taught_in": "https://scienceinpashto.org/gr/0-1/"
+   "url": "https://scienceinpashto.org/glossary/#dot-product",
+   "taught_in": "https://scienceinpashto.org/gr/1/"
   },
   {
    "ps": "اورتونورمال قاعده",
    "en": "orthonormal basis",
    "definition_ps": "هغه قاعده چې وکټورونه یې یو پر بل عمود دي او د هر یوه اوږدوالی 1 دی.",
-   "taught_in": "https://scienceinpashto.org/gr/0-1/"
+   "url": "https://scienceinpashto.org/glossary/#orthonormal-basis",
+   "taught_in": "https://scienceinpashto.org/gr/1/"
   },
   {
    "ps": "د کرونکر ډلټا",
    "en": "Kronecker delta",
    "definition_ps": "هغه نښه چې که دواړه شاخصونه یو شان وي 1 ده، او که نه 0.",
-   "taught_in": "https://scienceinpashto.org/gr/0-1/"
+   "url": "https://scienceinpashto.org/glossary/#kronecker-delta",
+   "taught_in": "https://scienceinpashto.org/gr/1/"
   },
   {
    "ps": "ثابت",
    "en": "invariant",
    "definition_ps": "هغه مقدار چې د مختصاتو یا قاعدې په بدلولو نه بدلېږي.",
-   "taught_in": "https://scienceinpashto.org/gr/0-1/"
+   "url": "https://scienceinpashto.org/glossary/#invariant",
+   "taught_in": "https://scienceinpashto.org/gr/1/"
   },
   {
    "ps": "مختصاتي قاعده",
    "en": "coordinate basis",
    "definition_ps": "هغه قاعده چې وکټورونه یې د ځای د وکټور له جزئي مشتقونو جوړېږي.",
-   "taught_in": "https://scienceinpashto.org/gr/0-1/"
+   "url": "https://scienceinpashto.org/glossary/#coordinate-basis",
+   "taught_in": "https://scienceinpashto.org/gr/1/"
   },
   {
    "ps": "قطبي مختصات",
    "en": "polar coordinates",
    "definition_ps": "هغه مختصات چې یو ټکی له مرکز څخه په واټن او په یوه زاویه ښيي.",
-   "taught_in": "https://scienceinpashto.org/gr/0-1/"
+   "url": "https://scienceinpashto.org/glossary/#polar-coordinates",
+   "taught_in": "https://scienceinpashto.org/gr/1/"
   },
   {
    "ps": "جزئي مشتق",
    "en": "partial derivative",
    "definition_ps": "د یوه تابع مشتق د یوه متحول په نسبت، چې نور متحولونه ثابت ساتل کېږي.",
-   "taught_in": "https://scienceinpashto.org/gr/0-2/"
+   "url": "https://scienceinpashto.org/glossary/#partial-derivative",
+   "taught_in": "https://scienceinpashto.org/gr/2/"
   },
   {
    "ps": "ځنځیري قاعده",
    "en": "chain rule",
    "definition_ps": "هغه قاعده چې د یوه تابع مشتق د منځنیو متحولونو له لارې ورکوي.",
-   "taught_in": "https://scienceinpashto.org/gr/0-2/"
+   "url": "https://scienceinpashto.org/glossary/#chain-rule",
+   "taught_in": "https://scienceinpashto.org/gr/2/"
   },
   {
    "ps": "د جاکوبین ماتریکس",
    "en": "Jacobian matrix",
    "definition_ps": "د هغو جزئي مشتقونو ماتریکس چې له یوو مختصاتو بلو ته بدلون ښيي.",
-   "taught_in": "https://scienceinpashto.org/gr/0-2/"
+   "url": "https://scienceinpashto.org/glossary/#jacobian-matrix",
+   "taught_in": "https://scienceinpashto.org/gr/2/"
   },
   {
    "ps": "د کرښې عنصر",
    "en": "line element",
    "definition_ps": "د دوو ډېرو نږدې ټکو تر منځ د واټن مربع، چې په مختصاتو لیکل شوې وي.",
-   "taught_in": "https://scienceinpashto.org/gr/0-2/"
+   "url": "https://scienceinpashto.org/glossary/#line-element",
+   "taught_in": "https://scienceinpashto.org/gr/2/"
   },
   {
    "ps": "متریک",
    "en": "metric",
    "definition_ps": "هغه مقدارونه چې د مختصاتو بدلون په رښتیني واټن بدلوي.",
-   "taught_in": "https://scienceinpashto.org/gr/0-2/"
+   "url": "https://scienceinpashto.org/glossary/#metric",
+   "taught_in": "https://scienceinpashto.org/gr/2/"
   },
   {
    "ps": "کووکټور",
    "en": "covector",
    "definition_ps": "هغه شی چې مرکبې یې لکه جزئي مشتقونه بدلېږي، او ښکتنی شاخص لري.",
-   "taught_in": "https://scienceinpashto.org/gr/0-2/"
+   "url": "https://scienceinpashto.org/glossary/#covector",
+   "taught_in": "https://scienceinpashto.org/gr/2/"
   },
   {
    "ps": "د اینشټاین د جمع قرارداد",
    "en": "Einstein summation convention",
    "definition_ps": "که یو شاخص په یوه جمله کې دوه ځله راشي، پر هغه جمع نیول کېږي.",
-   "taught_in": "https://scienceinpashto.org/gr/0-3/"
+   "url": "https://scienceinpashto.org/glossary/#einstein-summation-convention",
+   "taught_in": "https://scienceinpashto.org/gr/3/"
   },
   {
    "ps": "تکراري شاخص",
    "en": "dummy index",
    "definition_ps": "هغه شاخص چې دوه ځله راځي او جمع پرې نیول کېږي.",
-   "taught_in": "https://scienceinpashto.org/gr/0-3/"
+   "url": "https://scienceinpashto.org/glossary/#dummy-index",
+   "taught_in": "https://scienceinpashto.org/gr/3/"
   },
   {
    "ps": "ازاد شاخص",
    "en": "free index",
    "definition_ps": "هغه شاخص چې په یوه جمله کې یوازې یو ځل راځي.",
-   "taught_in": "https://scienceinpashto.org/gr/0-3/"
+   "url": "https://scienceinpashto.org/glossary/#free-index",
+   "taught_in": "https://scienceinpashto.org/gr/3/"
   },
   {
    "ps": "د ماتریکس اثر",
    "en": "trace",
    "definition_ps": "د یوه ماتریکس د قطر د عنصرونو جمع.",
-   "taught_in": "https://scienceinpashto.org/gr/0-3/"
+   "url": "https://scienceinpashto.org/glossary/#trace",
+   "taught_in": "https://scienceinpashto.org/gr/3/"
   },
   {
    "ps": "د لېوي چیویتا نښه",
    "en": "Levi-Civita symbol",
    "definition_ps": "هغه نښه چې د شاخصونو د ترتیب له مخې 1، منفي 1 یا 0 ده.",
-   "taught_in": "https://scienceinpashto.org/gr/0-3/"
+   "url": "https://scienceinpashto.org/glossary/#levi-civita-symbol",
+   "taught_in": "https://scienceinpashto.org/gr/3/"
   },
   {
    "ps": "د کریسټوفل نښې",
    "en": "Christoffel symbols",
    "definition_ps": "هغه مقدارونه چې ښيي قاعدوي وکټورونه له یوه ټکي تر بل ټکي څنګه بدلېږي.",
-   "taught_in": "https://scienceinpashto.org/gr/0-1/"
+   "url": "https://scienceinpashto.org/glossary/#christoffel-symbols",
+   "taught_in": "https://scienceinpashto.org/gr/1/"
   },
   {
    "ps": "تور تشیال",
    "en": "black hole",
    "definition_ps": "د فضا-وخت هغه سیمه چې جاذبه یې دومره قوي ده چې رڼا هم ترې نه شي وتلی.",
+   "url": "https://scienceinpashto.org/glossary/#black-hole",
    "taught_in": "https://scienceinpashto.org/gr/"
   }
  ]
