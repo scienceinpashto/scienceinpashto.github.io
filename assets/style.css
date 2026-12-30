@@ -28,6 +28,8 @@ h3 { color: var(--amber); font-size: 1.08rem; margin: 1.5rem 0 .3rem; }
 .button:hover { background: #1c2547; }
 .emblem { text-align: center; background: var(--navy); border-bottom: 3px solid var(--amber); border-radius: .5rem; margin: 0 0 1.2rem; padding: 1.2rem 0; }
 .emblem img { width: 260px; max-width: 70%; height: auto; }
+.picture { text-align: center; margin: 1.2rem 0; }
+.picture img { max-width: 100%; height: auto; border-radius: .5rem; }
 .cards { display: grid; gap: 1rem; }
 .card { display: block; border: 1px solid var(--line); border-radius: .6rem; padding: .4rem 1.1rem .7rem; text-decoration: none; color: inherit; background: var(--wash); }
 .card h3 { margin-top: .6rem; color: var(--navy); font-size: 1.2rem; }
@@ -51,6 +53,9 @@ h3 { color: var(--amber); font-size: 1.08rem; margin: 1.5rem 0 .3rem; }
 .contents ul { margin: 0 0 .4rem; padding-inline-start: 1.2rem; }
 .num { display: inline-block; min-width: 1.7rem; color: var(--amber); font-weight: 700; direction: ltr; unicode-bidi: isolate; text-align: end; }
 html[lang="en"] .num { text-align: start; }
+.notice { background: #fff4dc; border: 1px solid #f0c36d; border-inline-start: 6px solid var(--amber); border-radius: .4rem; padding: .5rem .9rem; margin: .9rem 0 1.1rem; font-size: 1.02rem; }
+.notice strong { font-weight: 800; color: var(--navy); }
+.spoken { background: var(--wash); border-inline-start: 5px solid var(--amber); border-radius: .4rem; padding: .5rem .9rem; font-size: .97rem; }
 .soon-note { color: var(--soft); background: var(--wash); border-radius: .4rem; padding: .3rem .9rem; }
 .video { position: relative; padding-top: 56.25%; margin: 1rem 0; background: #000; border-radius: .5rem; overflow: hidden; }
 .video .play { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; gap: .6rem; color: #fff; background: var(--navy); text-decoration: none; font-weight: 700; font-size: 1.15rem; }
@@ -117,7 +122,7 @@ a.uri, a.email { overflow-wrap: anywhere; }
   @page { margin: 2cm 1.8cm; }
   html { font-size: 11pt; }
   body { color: #000; line-height: 1.8; }
-  .top nav, .steps, .button, .button + .size, .video, .video + .size, .soon-note, .contents, .filter { display: none; }
+  .top nav, .steps, .button, .button + .size, .video, .video + .size, .soon-note, .notice, .spoken, .contents, .filter { display: none; }
   .top { background: none; color: #000; border-bottom: 1px solid #000; }
   .brand { color: #000; }
   .wrap { max-width: none; padding: 0; }
