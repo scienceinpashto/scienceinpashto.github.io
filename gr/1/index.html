@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'self'; frame-src https://www.youtube-nocookie.com; base-uri 'none'; form-action 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' https://static.cloudflareinsights.com/beacon.min.js; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'self' https://cloudflareinsights.com; frame-src https://www.youtube-nocookie.com; base-uri 'none'; form-action 'self' https://app.kit.com">
 <meta name="referrer" content="same-origin">
 <title>1: وکټورونه، قاعدې او مختصات | ساینس او مصنوعي ځیرکتیا په پښتو</title>
 <meta name="description" content="General Relativity 1: Vectors, bases and coordinates. Lesson notes in Pashto.">
@@ -24,14 +24,18 @@
 <link rel="icon" href="../../assets/icon.png">
 <link rel="stylesheet" href="../../assets/style.css">
 <script src="../../assets/video.js" defer></script>
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "13c3e168775a48efb34dbba8b6c34366"}'></script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"LearningResource","name":"لوست 1: وکټورونه، قاعدې او مختصات","description":"General Relativity 1: Vectors, bases and coordinates. Lesson notes in Pashto.","url":"https://scienceinpashto.org/gr/1/","inLanguage":"ps","author":{"@type":"Person","name":"Dr Wakil Sarfaraz","alternateName":"ډاکټر وکیل سرفراز"},"publisher":{"@type":"Organization","name":"Science and AI in Pashto","alternateName":"ساینس او مصنوعي ځیرکتیا په پښتو","url":"https://scienceinpashto.org/","logo":"https://scienceinpashto.org/assets/emblem.png"},"license":"https://creativecommons.org/licenses/by/4.0/","isAccessibleForFree":true,"alternateName":"Lesson 1: Vectors, bases and coordinates","position":1,"learningResourceType":"Lesson notes","educationalLevel":"Master's","isPartOf":{"@type":"Course","name":"General Relativity","url":"https://scienceinpashto.org/gr/","description":"A complete master's-level course: 36 lessons in 8 parts, from vectors and tensors to black holes, gravitational waves and cosmology. Every equation step by step, with worked examples, problems and full solutions.","provider":{"@type":"Organization","name":"Science and AI in Pashto","alternateName":"ساینس او مصنوعي ځیرکتیا په پښتو","url":"https://scienceinpashto.org/","logo":"https://scienceinpashto.org/assets/emblem.png"}},"encoding":[{"@type":"MediaObject","encodingFormat":"application/pdf","contentUrl":"https://scienceinpashto.org/pdf/gr-1.pdf"},{"@type":"MediaObject","encodingFormat":"text/plain","contentUrl":"https://scienceinpashto.org/gr/1/gr-1.txt"}],"video":{"@type":"VideoObject","name":"وکټورونه، قاعدې او مختصات","description":"General Relativity 1: Vectors, bases and coordinates. Lesson notes in Pashto.","contentUrl":"https://www.youtube.com/watch?v=UD9UDgmsFPo"}}</script>
 </head>
 <body>
 <header class="top"><div class="wrap">
-<a class="brand" href="../../"><img src="../../assets/logo.png" alt="" width="44" height="44"><span>ساینس او مصنوعي ځیرکتیا په پښتو</span></a>
-<nav><a href="../../gr/">کورسونه</a><a href="../../glossary/">قاموس</a><a href="../../search/">لټون</a><a href="../../mission/">موخه</a><a href="../../licence/">جواز</a><a href="../../support/">مرسته</a><a class="lang" href="../../en/gr/" lang="en">English</a></nav>
+<a class="brand" href="../../"><img src="../../assets/logo.png" alt="" width="56" height="56"><span>ساینس او مصنوعي ځیرکتیا په پښتو</span></a>
+<nav><a href="../../courses/" aria-current="page">کورسونه</a><a href="../../videos/">ویډیوګانې</a><a href="../../glossary/">قاموس</a><a href="../../mission/">زموږ په اړه</a></nav>
+<a class="find" href="../../search/" aria-label="لټون" title="لټون"><svg viewBox="0 0 20 20" width="20" height="20" aria-hidden="true"><circle cx="8.5" cy="8.5" r="6" fill="none" stroke="currentColor" stroke-width="2"/><path d="M13 13l5 5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></a>
+<a class="lang" href="../../en/gr/" lang="en">English</a>
 </div></header>
-<main class="wrap">
+<main>
+<div class="wrap read">
 <p class="notice"><strong>نوی نوښت، په دوامداره توګه د جوړېدو په حال کې.</strong> <a href="../../mission/#new">نور ولولئ</a></p>
 <p class="crumb"><a href="../">عمومي نسبیت</a> · <a href="../#part-1">لومړۍ برخه: هغه څه چې لومړی پکار دي</a> · لوست 1 له 36 څخه</p>
 <h1>لوست 1: وکټورونه، قاعدې او مختصات</h1>
@@ -119,11 +123,15 @@
 
 </article>
 <div class="cite"><strong>حواله:</strong><p>وکیل سرفراز، 2026. عمومي نسبیت، لوست 1: وکټورونه، قاعدې او مختصات. ساینس او مصنوعي ځیرکتیا په پښتو. <bdi dir="ltr">https://scienceinpashto.org/gr/1/</bdi></p><p lang="en" dir="ltr">Sarfaraz, W. (2026). General Relativity, Lesson 1: Vectors, bases and coordinates [in Pashto]. Science and AI in Pashto. https://scienceinpashto.org/gr/1/</p><p><a href="gr-1.txt">د لوست ساده متن (TXT)</a> · <a href="https://creativecommons.org/licenses/by/4.0/" rel="license">CC BY 4.0</a></p></div>
+<form class="invite" action="https://app.kit.com/forms/10407540/subscriptions" method="post"><h2>نوی لوست چې خپور شي، خبر مو کړم؟</h2><p>خپل برېښنالیک ولیکئ. د هر نوي لوست یا ویډیو له خپرېدو سره به یو لنډ برېښنالیک درته راشي، او بل هېڅ نه.</p><span><label class="hid" for="mail-lesson">ستاسو برېښنالیک</label><input id="mail-lesson" name="email_address" type="email" required autocomplete="email" dir="ltr" placeholder="name@example.com"><button>خبر مې کړئ</button></span><p class="size">وړیا. هر وخت یې په یوه کلیک بندولی شئ. ستاسو برېښنالیک له هېچا سره نه شریکېږي. <a href="../../privacy/">محرمیت</a></p></form>
 <nav class="steps"><a class="next" href="../../gr/2/"><small>راتلونکی لوست</small>2: د څو متحولونو حساب</a></nav>
+</div>
 </main>
 <footer class="foot"><div class="wrap">
+<img class="seal" src="../../assets/emblem.png" alt="" width="96" height="96" loading="lazy">
+<div><p class="name">ساینس او مصنوعي ځیرکتیا په پښتو</p>
 <p>لیکلي مواد د <a href="https://creativecommons.org/licenses/by/4.0/" rel="license">CC BY 4.0</a> تر جواز لاندې. © ډاکټر وکیل سرفراز</p>
-<p><a href="../../downloads/">دوتنې</a> · <a href="../../privacy/">محرمیت</a> · <a href="https://www.youtube.com/@wakil08">YouTube</a> · <a href="mailto:contact@scienceinpashto.org">contact@scienceinpashto.org</a></p>
+<p class="links"><a href="../../mission/">موخه</a><a href="../../support/">مرسته</a><a href="../../licence/">جواز</a><a href="../../downloads/">دوتنې</a><a href="../../privacy/">محرمیت</a><a href="https://www.youtube.com/@wakil08">YouTube</a><a href="mailto:contact@scienceinpashto.org">contact@scienceinpashto.org</a></p></div>
 </div></footer>
 </body>
 </html>
