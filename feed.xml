@@ -1,0 +1,162 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="ps">
+<title>ساینس او مصنوعي ځیرکتیا په پښتو</title>
+<subtitle>Science and AI in Pashto</subtitle>
+<id>https://scienceinpashto.org/</id>
+<link href="https://scienceinpashto.org/"/>
+<link rel="self" type="application/atom+xml" href="https://scienceinpashto.org/feed.xml"/>
+<updated>2026-12-30T00:00:00Z</updated>
+<author><name>ډاکټر وکیل سرفراز</name></author>
+<rights>CC BY 4.0</rights>
+<entry>
+<title>عمومي نسبیت، لوست 1: وکټورونه، قاعدې او مختصات | General Relativity, Lesson 1: Vectors, bases and coordinates</title>
+<link href="https://scienceinpashto.org/gr/1/"/>
+<id>https://scienceinpashto.org/gr/#lesson-1</id>
+<published>2026-12-30T00:00:00Z</published>
+<updated>2026-12-30T00:00:00Z</updated>
+</entry>
+<entry>
+<title>ماشین ستاسو جمله څنګه بشپړوي؟ | How a machine finishes your sentence</title>
+<link href="https://scienceinpashto.org/videos/next-word/"/>
+<id>https://scienceinpashto.org/videos/next-word/</id>
+<published>2026-12-24T00:00:00Z</published>
+<updated>2026-12-24T00:00:00Z</updated>
+<summary>هغه ماشین چې د انسان په څېر لیکي، یو کوچنی کار بیا بیا کوي: د متن هرې هغې ټوټې ته نمره ورکوي چې پېژني یې، او د راتلونکې ټوټې د غوره کولو لپاره ډایس اچوي.</summary>
+</entry>
+<entry>
+<title>داغونه پر بدن، کړۍ پر لکۍ: ولې برعکس نه؟ | Spotted body, striped tail: never the reverse</title>
+<link href="https://scienceinpashto.org/videos/leopard-tail/"/>
+<id>https://scienceinpashto.org/videos/leopard-tail/</id>
+<published>2026-12-24T00:00:00Z</published>
+<updated>2026-12-24T00:00:00Z</updated>
+<summary>پړانګ پر بدن داغونه لري او پر لکۍ کړۍ. برعکس یې ولټوئ، یو کرښه لرونکی ژوی چې داغداره لکۍ ولري، او هېڅ به ونه مومئ.</summary>
+</entry>
+<entry>
+<title>دا مخ له شور څخه څنګه جوړ شو؟ | This face does not exist. An AI drew it from pure noise. How?</title>
+<link href="https://scienceinpashto.org/videos/face/"/>
+<id>https://scienceinpashto.org/videos/face/</id>
+<published>2026-12-24T00:00:00Z</published>
+<updated>2026-12-24T00:00:00Z</updated>
+<summary>دا کس هېڅکله ژوندی نه و. څو دقیقې مخکې، دا انځور خالص شور و. دا ده هغه معادله چې دا مخ یې جوړ کړ، او ولې د هغې بشپړه بڼه یوازې کاپي کولی شوای.</summary>
+</entry>
+<entry>
+<title>د 0 او 1 ترمنځ پټ بې نهایت | The infinity hiding between 0 and 1</title>
+<link href="https://scienceinpashto.org/videos/infinity/"/>
+<id>https://scienceinpashto.org/videos/infinity/</id>
+<published>2026-12-24T00:00:00Z</published>
+<updated>2026-12-24T00:00:00Z</updated>
+<summary>د 0 او 1 ترمنځ عددونه د شمېرلو له عددونو ډېر دي. دا د کانتور ثبوت دی، یو رقم په یو وخت.</summary>
+</entry>
+<entry>
+<title>یو لوییدونکی کب ولې نوې کرښې پیدا کوي؟ | Why does a growing fish gain new stripes?</title>
+<link href="https://scienceinpashto.org/videos/fish/"/>
+<id>https://scienceinpashto.org/videos/fish/</id>
+<published>2026-12-23T00:00:00Z</published>
+<updated>2026-12-23T00:00:00Z</updated>
+<summary>د زېبرا کرښې یوازې غځېږي کله چې لویېږي. یو ځوان فرښته کب خپل واټن ساتي، او په تشو کې نوې کرښې راښکاره کېږي: په یوه معادله کې یو اضافي حد وایي چې کله.</summary>
+</entry>
+<entry>
+<title>پنځه عددونه چې یو بل ته یې هېڅ اړتیا نه درلوده، یوه کرښه یې سره تړي | Five numbers, one line</title>
+<link href="https://scienceinpashto.org/videos/euler/"/>
+<id>https://scienceinpashto.org/videos/euler/</id>
+<published>2026-12-23T00:00:00Z</published>
+<updated>2026-12-23T00:00:00Z</updated>
+<summary>صفر، یو، π، e او i د ریاضي له 5 بېلو کونجونو راغلي دي. یوه لنډه کرښه دا ټول 5 بالکل سره تړي، او تر پایه به وګورئ چې ولې باید همداسې وي.</summary>
+</entry>
+<entry>
+<title>زېبرې ولې کرښې لري، خو پړانګان داغونه؟ | Why do zebras have stripes but leopards have spots?</title>
+<link href="https://scienceinpashto.org/videos/zebra/"/>
+<id>https://scienceinpashto.org/videos/zebra/</id>
+<published>2026-12-23T00:00:00Z</published>
+<updated>2026-12-23T00:00:00Z</updated>
+<summary>پړانګ او زېبرا کولای شي هماغه دوه کیمیاوي مواد او هماغه دوه معادلې وکاروي. یو عدد ټاکي چې داغونه که کرښې؛ د جنین اندازه ټاکي چې څو.</summary>
+</entry>
+<entry>
+<title>درېو څپو ستاسو د ګوتې نښه ستاسو له زېږېدو مخکې کښلې | Three waves drew your fingerprint</title>
+<link href="https://scienceinpashto.org/videos/fingerprints/"/>
+<id>https://scienceinpashto.org/videos/fingerprints/</id>
+<published>2026-12-23T00:00:00Z</published>
+<updated>2026-12-23T00:00:00Z</updated>
+<summary>د ځمکې پر مخ بل هېڅوک ستاسو د ګوتې نښه نه لري، حتی یو شان غبرګولی هم نه. دا نښه درېو څپو کښلې چې ستاسو له زېږېدو مخکې ستاسو د ګوتې پر سر سره وټکر شوې.</summary>
+</entry>
+<entry>
+<title>توپ یوه لاره نیسي، الکترون هره لاره. ولې؟ | One path for a ball, every path for an electron</title>
+<link href="https://scienceinpashto.org/videos/one-path/"/>
+<id>https://scienceinpashto.org/videos/one-path/</id>
+<published>2026-12-23T00:00:00Z</published>
+<updated>2026-12-23T00:00:00Z</updated>
+<summary>یو توپ وغورځوئ، یوه پاکه قوسي لاره نیسي. یو الکترون وولئ، په یو وخت هره لاره نیسي. دواړه د هماغو قوانینو تابع دي، او توپیر یې یو عدد دی.</summary>
+</entry>
+<entry>
+<title>ایا مصنوعي ځیرکتیا له واکه وځي؟ | AI now helps build AI. One number decides whether it runs away.</title>
+<link href="https://scienceinpashto.org/videos/runaway/"/>
+<id>https://scienceinpashto.org/videos/runaway/</id>
+<published>2026-12-23T00:00:00Z</published>
+<updated>2026-12-23T00:00:00Z</updated>
+<summary>مصنوعي ځیرکتیا اوس د راتلونکې مصنوعي ځیرکتیا په جوړولو کې مرسته کوي. دا یوه کړۍ ده، او کړۍ کېدی شي سړه شي، یو شان پاتې شي یا له واکه ووځي. یو عدد ټاکي چې کوم یو. دا ده معادله، هغه څه چې تر اوسه اندازه شوي، او هغه څه چې باید ورته وګورو.</summary>
+</entry>
+<entry>
+<title>کله چې 2 تور تشیالونه ټکر کوي، څه اورو؟ | What we hear when two black holes collide</title>
+<link href="https://scienceinpashto.org/videos/collide/"/>
+<id>https://scienceinpashto.org/videos/collide/</id>
+<published>2026-12-22T00:00:00Z</published>
+<updated>2026-12-22T00:00:00Z</updated>
+<summary>لړزه یوازې 0.2 ثانیې وه. دا لړزه دقیقاً هغه فریکونسي لري چې ستاسو غوږ یې اوري.</summary>
+</entry>
+<entry>
+<title>ستاسو د بدن هر اتوم باید ړنګ شوی وای | Every atom in your body should have collapsed</title>
+<link href="https://scienceinpashto.org/videos/atom/"/>
+<id>https://scienceinpashto.org/videos/atom/</id>
+<published>2026-12-22T00:00:00Z</published>
+<updated>2026-12-22T00:00:00Z</updated>
+<summary>د فزیک د هغو قوانینو له مخې چې له یوې پېړۍ لږ مخکې وو، باید ستاسو هر اتوم د یوې ثانیې په 16 ټریلیونمو برخو کې ځان له منځه وړی وای. بیا به هغه یو شی درته وښیم چې تاسو ژغوري.</summary>
+</entry>
+<entry>
+<title>دویم درز ولې الکترونونه دروي؟ | How can opening a second slit stop electrons arriving?</title>
+<link href="https://scienceinpashto.org/videos/slits/"/>
+<id>https://scienceinpashto.org/videos/slits/</id>
+<published>2026-12-22T00:00:00Z</published>
+<updated>2026-12-22T00:00:00Z</updated>
+<summary>یو درز خلاص کړئ، الکترونونه دلته لوېږي. دویم هم خلاص کړئ، او ودرېږي. یوه معادله، ګام په ګام حل شوې، ښيي چې ولې. انیمېشن نه دی: رښتینی حل دی.</summary>
+</entry>
+<entry>
+<title>ایا مصنوعي ځیرکتیا ستاسو د بانک قلف مات کړ؟ | Did AI just break the lock on your bank?</title>
+<link href="https://scienceinpashto.org/videos/lock/"/>
+<id>https://scienceinpashto.org/videos/lock/</id>
+<published>2026-12-22T00:00:00Z</published>
+<updated>2026-12-22T00:00:00Z</updated>
+<summary>په 2026 کال کې مصنوعي ځیرکتیا د رمزونو د ماتولو په یوه ریکارډ کې مرسته وکړه، او امنیتي ادارو ټولو ته وویل چې خپل قلفونه بدل کړي. نو ایا ستاسو پیسې خوندي دي؟ ځواب یو عدد دی: 35 میلیارده. دلته ګورو چې له کومه راځي.</summary>
+</entry>
+<entry>
+<title>که تور تشیال وڅرخېږي، څه کېږي؟ | What if a black hole spins?</title>
+<link href="https://scienceinpashto.org/videos/spin/"/>
+<id>https://scienceinpashto.org/videos/spin/</id>
+<published>2026-12-21T00:00:00Z</published>
+<updated>2026-12-21T00:00:00Z</updated>
+<summary>نن تور تشیال څرخوو. په دې دروازه کې ستاسو 1 ساعت نږدې 11 ساعته کېږي، او هېڅ وزن نه احساسوئ.</summary>
+</entry>
+<entry>
+<title>وخت ولې د تور تشیال څنګ ته ورو تېرېږي؟ | Why time runs slow beside a black hole</title>
+<link href="https://scienceinpashto.org/videos/time/"/>
+<id>https://scienceinpashto.org/videos/time/</id>
+<published>2026-12-21T00:00:00Z</published>
+<updated>2026-12-21T00:00:00Z</updated>
+<summary>ستاسو سر ستاسو له پښو زوړ دی، او دا په لابراتوار کې اندازه شوې ده. د یوه تور تشیال څنګ ته، ستاسو 1 ساعت کولی شي د نورې نړۍ 7 کاله شي.</summary>
+</entry>
+<entry>
+<title>تور تشیال له یوې معادلې څخه: کمپیوټر یې څنګه رسموي؟ | A black hole from one equation</title>
+<link href="https://scienceinpashto.org/videos/blackhole/"/>
+<id>https://scienceinpashto.org/videos/blackhole/</id>
+<published>2026-12-21T00:00:00Z</published>
+<updated>2026-12-21T00:00:00Z</updated>
+<summary>د تور تشیال دا انځور هېڅ کامرې نه دی اخیستی: کمپیوټر له یوې معادلې څخه حساب کړی دی. له یوې لوېدونکې ډبرې پیل کوو، او په پای کې پخپله تور تشیال ته لوېږو.</summary>
+</entry>
+<entry>
+<title>د دوهمې درجې فورمول ولې تل کار کوي؟ | Why the quadratic formula always works</title>
+<link href="https://scienceinpashto.org/videos/quadratic/"/>
+<id>https://scienceinpashto.org/videos/quadratic/</id>
+<published>2026-12-18T00:00:00Z</published>
+<updated>2026-12-18T00:00:00Z</updated>
+<summary>دا فورمول ولې د هرې دوهمې درجې معادلې لپاره کار کوي؟ نن یې یاد نه کړو: له یوې مربع څخه یې جوړوو.</summary>
+</entry>
+</feed>

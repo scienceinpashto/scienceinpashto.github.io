@@ -1,5 +1,3 @@
-// A lesson's video: the player is put in place only when the button is pressed. Until then nothing is
-// asked of YouTube. Without this script the button is a plain link to the video.
 "use strict";
 document.addEventListener("click", (event) => {
   const link = event.target.closest("a[data-video]");

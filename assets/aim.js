@@ -1,7 +1,3 @@
-// The home page's opening picture: a ray of light sent past the black hole where the visitor points.
-// For light in the Schwarzschild spacetime the path, in the coordinates the picture uses and in units of M,
-// obeys  r'' = -3 h^2 r / |r|^5  with h = |r x v| (the orbit equation u'' + u = 3u^2). The site's build draws
-// the standing rays with the project's own solver; a test holds this file to the same closed forms.
 "use strict";
 const AIM = { FROM: 60, CAPTURE: 3 * Math.sqrt(3) };
 AIM.ray = function (b) {
@@ -22,7 +18,6 @@ AIM.ray = function (b) {
     if (r > start) break;                          // as far away again as it began
   }
   points.push([x, y]);
-  // how far the light has turned from the straight line it would have followed between the same two distances
   const far = Math.hypot(x, y), size = Math.abs(b);
   const straight = Math.PI - Math.asin(Math.min(1, size / start)) - Math.asin(Math.min(1, size / far));
   return { points, caught, bent: Math.abs(swept) - straight };

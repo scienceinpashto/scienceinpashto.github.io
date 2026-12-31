@@ -1,5 +1,3 @@
-// The question and the term of the day: the same for every visitor on the same day (the day counted in UTC).
-// Without this script the page shows the newest video and the first term.
 "use strict";
 (() => {
   const holder = document.getElementById("today-data");

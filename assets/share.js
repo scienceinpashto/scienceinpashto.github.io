@@ -1,4 +1,3 @@
-// "Copy the link": shown only where the browser can copy; the other ways to share are plain links.
 "use strict";
 for (const button of document.querySelectorAll("button[data-copy]")) {
   if (!navigator.clipboard) continue;
