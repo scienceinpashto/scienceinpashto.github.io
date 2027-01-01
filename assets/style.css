@@ -208,6 +208,8 @@ h3 { color: var(--amber-text); font-size: 1.08rem; margin: 1.5rem 0 .3rem; }
 .state { font-size: .75rem; border-radius: 1rem; padding: 0 .55rem; border: 1px solid var(--line); color: var(--soft); white-space: nowrap; }
 .state.published { color: #1B7F4B; border-color: #1B7F4B; }
 .state.filmed { background: var(--navy); border-color: var(--navy); color: #fff; }
+a.state { text-decoration: none; padding: .3rem .75rem; display: inline-block; }
+a.state:hover { box-shadow: 0 0 0 2px var(--bright); }
 .needs { font-size: .95rem; background: var(--wash); border-radius: .4rem; padding: .3rem .9rem; margin: .6rem 0; }
 .needs ul { margin: 0; padding-inline-start: 1.2rem; }
 .contents { margin: 1rem 0; border: 1px solid var(--line); border-radius: .4rem; padding: .2rem .9rem; }
