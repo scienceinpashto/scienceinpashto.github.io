@@ -5,9 +5,17 @@
 <id>https://scienceinpashto.org/</id>
 <link href="https://scienceinpashto.org/"/>
 <link rel="self" type="application/atom+xml" href="https://scienceinpashto.org/feed.xml"/>
-<updated>2026-12-31T00:00:00Z</updated>
+<updated>2027-01-01T00:00:00Z</updated>
 <author><name>ډاکټر وکیل سرفراز</name></author>
 <rights>CC BY 4.0</rights>
+<entry>
+<title>بند او بې برېښنا ټلیفون عکسونه څنګه کلونه ساتلی شي؟ | How a dead phone keeps your photos for years</title>
+<link href="https://scienceinpashto.org/videos/memory/"/>
+<id>https://scienceinpashto.org/videos/memory/</id>
+<published>2027-01-01T00:00:00Z</published>
+<updated>2027-01-01T00:00:00Z</updated>
+<summary>که برېښنا نه وه، نو ستاسو عکس چا ساتلی و؟ بندیانو: څو الکترونونه، د داسې دېوال تر شا چې دروازه نه لري.</summary>
+</entry>
 <entry>
 <title>عمومي نسبیت، لوست 2: د څو متحولونو حساب | General Relativity, Lesson 2: Calculus of several variables</title>
 <link href="https://scienceinpashto.org/gr/2/"/>
