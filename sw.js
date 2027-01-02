@@ -2,7 +2,7 @@
 // What is kept: the pages opened, the files they are made of, and a PDF only when "keep this lesson" was pressed. It
 // stays in this browser; the button on the privacy page removes it. The build writes the words and the version in.
 "use strict";
-const SITE = {"version": "85106071537bdb6f", "words": {"ps": {"offline": "انټرنټ نشته", "offline_text": "دا پاڼه مو مخکې نه وه پرانیستې، نو په دې وسیله کې نشته. کله چې انټرنټ بېرته راشي، بیا هڅه وکړئ.", "offline_here": "دا پاڼې همدا اوس لوستلی شئ"}, "en": {"offline": "No network", "offline_text": "You have not opened this page before, so it is not on this device. Try again when the network is back.", "offline_here": "These pages can be read now"}}}, KEPT = "scienceinpashto", PATIENCE = 4000;      // ms to wait for a slow network where a copy is kept
+const SITE = {"version": "94016fcb8e885fda", "words": {"ps": {"offline": "انټرنټ نشته", "offline_text": "دا پاڼه مو مخکې نه وه پرانیستې، نو په دې وسیله کې نشته. کله چې انټرنټ بېرته راشي، بیا هڅه وکړئ.", "offline_here": "دا پاڼې همدا اوس لوستلی شئ"}, "en": {"offline": "No network", "offline_text": "You have not opened this page before, so it is not on this device. Try again when the network is back.", "offline_here": "These pages can be read now"}}}, KEPT = "scienceinpashto", PATIENCE = 4000;      // ms to wait for a slow network where a copy is kept
 
 const plain = (url) => { const at = new URL(url); return at.origin + at.pathname; };            // never what was searched for
 const whole = (answer) => answer && answer.status === 200 && answer.type === "basic";
